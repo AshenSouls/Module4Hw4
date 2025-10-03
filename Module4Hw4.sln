@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Module4Hw4", "Module4Hw4\Module4Hw4.csproj", "{8C678E1D-D1D7-A77A-54A8-08E06593885F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C678E1D-D1D7-A77A-54A8-08E06593885F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C678E1D-D1D7-A77A-54A8-08E06593885F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C678E1D-D1D7-A77A-54A8-08E06593885F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C678E1D-D1D7-A77A-54A8-08E06593885F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9D1BDD98-4F57-40E4-AEBE-86B587D9524A}
+	EndGlobalSection
+EndGlobal
